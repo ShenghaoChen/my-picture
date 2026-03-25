@@ -28,16 +28,16 @@
 
 <!--    自定义SQL  -->
     <!-- 获取存储使用量排名前 N 的空间 -->
-    <select id="getTopNSpaceUsage" resultMap="BaseResultMap">
-        SELECT <include refid="Base_Column_List"/>
-        FROM space
-        ORDER BY totalSize DESC
-        LIMIT #{topN}
-    </select>
+<!--    <select id="getTopNSpaceUsage" resultMap="BaseResultMap">-->
+<!--        SELECT <include refid="Base_Column_List"/>-->
+<!--        FROM space-->
+<!--        ORDER BY totalSize DESC-->
+<!--        LIMIT #{topN}-->
+<!--    </select>-->
 
     <!-- 删除某用户的所有空间 -->
-    <delete id="deleteByUserId">
-        DELETE FROM space WHERE userId = #{userId}
-    </delete>
+<!--    <delete id="deleteByUserId">-->
+<!--        DELETE FROM space WHERE userId = #{userId}-->
+<!--    </delete>-->
 
 </mapper>

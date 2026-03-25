@@ -6,7 +6,6 @@ import org.apache.shardingsphere.sharding.api.sharding.standard.StandardSharding
 
 import java.util.ArrayList;
 import java.util.Collection;
-import java.util.Properties;
 
 public class PictureShardingAlgorithm implements StandardShardingAlgorithm<Long> {
 
@@ -32,13 +31,4 @@ public class PictureShardingAlgorithm implements StandardShardingAlgorithm<Long>
         return new ArrayList<>();
     }
 
-    @Override
-    public Properties getProps() {
-        return null;
-    }
-
-    @Override
-    public void init(Properties properties) {
-
-    }
 }
